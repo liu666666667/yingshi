@@ -1,5 +1,5 @@
 {
- "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;bfdac9a726aa47271524507d0e62b8e7",
+ "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;251011b6457462fd9b709bbb6d143140",
  "lives": [
   {
    "name": "migu",
@@ -1532,7 +1532,13 @@
    "api": "csp_Libvio",
    "searchable": 1,
    "quickSearch": 1,
-   "ext": "https://www.libvio.to",
+   "ext": {
+    "site": [
+     "https://libvio.host",
+     "https://www.libvio.to",
+     "https://libviobd.com"
+    ]
+   },
    "timeout": 60
   },
   {
