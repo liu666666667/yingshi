@@ -23,7 +23,9 @@
      "jinyingyun",
      "jsyun",
      "ukyun",
+     "changzhang",
      "dytt",
+     "jjzy",
      "gsyun",
      "qq"
     ],
@@ -36,7 +38,7 @@
  "flags": [],
  "spider": "https://raw.liucn.cc/box/fty.jar",
  "logo": "",
- "version": "202612160533",
+ "version": "202612180533",
  "sites": [
   {
    "key": "暴风资源2",
@@ -59,14 +61,14 @@
    "flag": "mjzy"
   },
   {
-   "key": "cmsqlys",
-   "name": "cms_qlys",
+   "key": "优质",
+   "name": "优质",
    "type": 1,
-   "api": "https://qlys.cc/api.php/provide/vod",
+   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "flag": "xiguam3u8"
+   "flag": "1080zyk"
   },
   {
    "key": "大众",
@@ -79,16 +81,6 @@
    "flag": "dzm3u8"
   },
   {
-   "key": "cmsbfzy2",
-   "name": "cms_bfzy2",
-   "type": 1,
-   "api": "https://bfzy2.tv/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "flag": "bfzym3u8"
-  },
-  {
    "key": "巨量",
    "name": "巨量",
    "type": 1,
@@ -97,6 +89,26 @@
    "quickSearch": 1,
    "filterable": 0,
    "flag": "jlm3u8"
+  },
+  {
+   "key": "暴风",
+   "name": "暴风",
+   "type": 1,
+   "api": "https://apibfzy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "flag": "bfzym3u8"
+  },
+  {
+   "key": "cmsbfzy2",
+   "name": "cms_bfzy2",
+   "type": 1,
+   "api": "https://bfzy2.tv/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "flag": "bfzym3u8"
   },
   {
    "key": "360资源ZZ",
@@ -109,14 +121,34 @@
    "flag": "360zy"
   },
   {
-   "key": "天堂资源1号VIP源",
-   "name": "天堂┃资源·1号VIP源",
+   "key": "itv07",
+   "name": "itv_07",
    "type": 1,
-   "api": "https://api.dyttcj.com/api.php/provide/vod",
+   "api": "https://api.changzhang.tv/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "flag": "dytt"
+   "flag": "changzhang"
+  },
+  {
+   "key": "feifanapi",
+   "name": "feifanapi",
+   "type": 1,
+   "api": "https://api.ffzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "flag": "feifan"
+  },
+  {
+   "key": "非凡2",
+   "name": "非凡2",
+   "type": 1,
+   "api": "https://ffzy.tv/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "flag": "feifan"
   },
   {
    "key": "6非凡",
@@ -139,34 +171,14 @@
    "flag": "feifan"
   },
   {
-   "key": "非凡2",
-   "name": "非凡2",
+   "key": "天堂资源1号VIP源",
+   "name": "天堂┃资源·1号VIP源",
    "type": 1,
-   "api": "https://ffzy.tv/api.php/provide/vod",
+   "api": "https://api.dyttcj.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "flag": "feifan"
-  },
-  {
-   "key": "feifanapi",
-   "name": "feifanapi",
-   "type": 1,
-   "api": "https://api.ffzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "flag": "feifan"
-  },
-  {
-   "key": "20量子",
-   "name": "20-量子",
-   "type": 1,
-   "api": "https://lzizy3.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "flag": "liangzi"
+   "flag": "dytt"
   },
   {
    "key": "16量子",
@@ -189,14 +201,14 @@
    "flag": "liangzi"
   },
   {
-   "key": "19量子",
-   "name": "19-量子",
+   "key": "itv05",
+   "name": "itv_05",
    "type": 1,
-   "api": "https://lzizy.net/api.php/provide/vod",
+   "api": "http://caiji.jjzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "flag": "liangzi"
+   "flag": "jjzy"
   },
   {
    "key": "17量子",
@@ -209,34 +221,44 @@
    "flag": "liangzi"
   },
   {
-   "key": "豪华",
-   "name": "豪华",
+   "key": "19量子",
+   "name": "19-量子",
    "type": 1,
-   "api": "https://haohuazy.com/api.php/provide/vod",
+   "api": "https://lzizy.net/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "flag": "hhyun"
+   "flag": "liangzi"
   },
   {
-   "key": "红牛资源",
-   "name": "红牛资源",
+   "key": "20量子",
+   "name": "20-量子",
    "type": 1,
-   "api": "https://hongniuzy2.com/api.php/provide/vod",
+   "api": "https://lzizy3.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "flag": "hnyun"
+   "flag": "liangzi"
   },
   {
-   "key": "光速资源",
-   "name": "光速资源",
+   "key": "itv04",
+   "name": "itv_04",
    "type": 1,
-   "api": "https://api.guangsuapi.com/api.php/provide/vod",
+   "api": "https://lzizy8.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "flag": "gsyun"
+   "flag": "liangzi"
+  },
+  {
+   "key": "采集集合",
+   "name": "采集集合+",
+   "type": 1,
+   "api": "https://zhangqun1818.serv00.net/cj/cjjh.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "flag": "liangzi"
   },
   {
    "key": "hongniu3",
@@ -249,34 +271,14 @@
    "flag": "hnyun"
   },
   {
-   "key": "cmsjinying",
-   "name": "cms_jinying",
+   "key": "itv02",
+   "name": "itv_02",
    "type": 1,
-   "api": "https://jyzyapi.com/provide/vod",
+   "api": "https://huyazy.net/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "flag": "jinyingyun"
-  },
-  {
-   "key": "cmshaohua",
-   "name": "cms_haohua",
-   "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "flag": "hhyun"
-  },
-  {
-   "key": "cmssubo",
-   "name": "cms_subo",
-   "type": 1,
-   "api": "https://subocj.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "flag": "subyun"
+   "flag": "hyyun"
   },
   {
    "key": "jinying",
@@ -289,6 +291,26 @@
    "flag": "jinyingyun"
   },
   {
+   "key": "豪华",
+   "name": "豪华",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "flag": "hhyun"
+  },
+  {
+   "key": "豪华2",
+   "name": "豪华",
+   "type": 1,
+   "api": "https://haohuazy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "flag": "hhyun"
+  },
+  {
    "key": "极速一伊影视",
    "name": "极速┃一伊影视",
    "type": 1,
@@ -299,10 +321,30 @@
    "flag": "jsyun"
   },
   {
+   "key": "itv06",
+   "name": "itv_06",
+   "type": 1,
+   "api": "http://jisuziyuan.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "flag": "jsyun"
+  },
+  {
    "key": "极速资源2",
    "name": "极速资源2",
    "type": 1,
    "api": "https://jisuzy.tv/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "flag": "jsyun"
+  },
+  {
+   "key": "极速",
+   "name": "极速",
+   "type": 1,
+   "api": "https://jszyapicj.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
@@ -411,7 +453,7 @@
    "key": "速播",
    "name": "速播",
    "type": 1,
-   "api": "http://192.168.1.194:8105/api?u=https%3A%2F%2Fsubocaiji.com%2Fapi.php%2Fprovide%2Fvod",
+   "api": "http://192.168.1.194:8105/api?u=https%3A%2F%2Fsubocj.com%2Fapi.php%2Fprovide%2Fvod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
@@ -453,15 +495,6 @@
    "filterable": 0
   },
   {
-   "key": "ruyi",
-   "name": "ruyi",
-   "type": 1,
-   "api": "http://192.168.1.194:8105/api?u=https%3A%2F%2Fcj.rycjapi.com%2Fapi.php%2Fprovide%2Fvod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0
-  },
-  {
    "key": "影视尤酷直连",
    "name": "影视 • 尤酷[直连]",
    "type": 1,
@@ -480,10 +513,10 @@
    "filterable": 0
   },
   {
-   "key": "itv04",
-   "name": "itv_04",
+   "key": "影视量子直连",
+   "name": "影视 • 量子[直连]",
    "type": 1,
-   "api": "https://lzizy8.com/api.php/provide/vod",
+   "api": "https://cj.lziapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
@@ -498,55 +531,55 @@
    "filterable": 0
   },
   {
-   "key": "itv10",
-   "name": "itv_10",
+   "key": "subo",
+   "name": "subo",
    "type": 1,
-   "api": "https://hong.hgyx.vip/api.php/provide/vod",
+   "api": "https://subocaiji.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
   },
   {
-   "key": "itv07",
-   "name": "itv_07",
+   "key": "光速",
+   "name": "光速",
    "type": 1,
-   "api": "https://api.changzhang.tv/api.php/provide/vod",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
   },
   {
-   "key": "itv02",
-   "name": "itv_02",
+   "key": "红牛",
+   "name": "红牛",
    "type": 1,
-   "api": "https://huyazy.net/api.php/provide/vod",
+   "api": "https://hongniuzy2.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
   },
   {
-   "key": "itv06",
-   "name": "itv_06",
+   "key": "金鹰资源",
+   "name": "金鹰资源",
    "type": 1,
-   "api": "http://jisuziyuan.com/api.php/provide/vod",
+   "api": "https://jyzyapi.com/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
   },
   {
-   "key": "itv05",
-   "name": "itv_05",
+   "key": "如意",
+   "name": "如意",
    "type": 1,
-   "api": "http://caiji.jjzyapi.com/api.php/provide/vod",
+   "api": "https://cj.rycjapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
   },
   {
-   "key": "影视360",
-   "name": "影视 • 360",
+   "key": "茅台资源站",
+   "name": "茅台资源站",
    "type": 1,
-   "api": "https://360zy.com/api.php/provide/vod",
+   "api": "https://mtzy5.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0
