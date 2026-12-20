@@ -1,5 +1,5 @@
 {
- "spider": "https://clun.top/pg.jar;md5;a6b79fd08215398dc52f94fa4b91d607",
+ "spider": "https://clun.top/pg.jar;md5;bd38d8a620cfba5e14271bc2186111b5",
  "lives": [
   {
    "name": "最强国内直播(合并版可回看)",
@@ -983,7 +983,9 @@
    "changeable": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": ""
+   "ext": {
+    "proxy": "proxy"
+   }
   },
   {
    "key": "美剧迷",
@@ -1496,7 +1498,7 @@
    "name": "ikun",
    "type": 1,
    "api": "http://127.0.0.1:10079/p/0/proxy/https://ikunzyapi.com/api.php/provide/vod/?",
-   "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=proxy&url=",
+   "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=noproxy&url=",
    "playerType": 1,
    "searchable": 1,
    "changeable": 1
@@ -1506,7 +1508,7 @@
    "name": "暴風",
    "type": 1,
    "api": "http://127.0.0.1:10079/p/0/proxy/https://bfzyapi.com/api.php/provide/vod?",
-   "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=proxy&url=",
+   "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=noproxy&url=",
    "searchable": 1,
    "changeable": 1
   },
@@ -1524,7 +1526,7 @@
    "name": "量子",
    "type": 1,
    "api": "http://127.0.0.1:10079/p/0/proxy/http://cj.lziapi.com/api.php/provide/vod/?",
-   "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=proxy&url=",
+   "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=noproxy&url=",
    "playerType": 1,
    "searchable": 1,
    "changeable": 1
@@ -1534,7 +1536,7 @@
    "name": "非凡",
    "type": 1,
    "api": "http://127.0.0.1:10079/p/0/proxy/http://cj.ffzyapi.com/api.php/provide/vod/?",
-   "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=proxy&url=",
+   "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=noproxy&url=",
    "playerType": 1,
    "searchable": 1,
    "changeable": 1,
