@@ -1,104 +1,126 @@
 {
  "spider": "https://raw.liucn.cc/box/fty.jar",
- "logo": "./ext/app_icon.png",
- "danmaku": "http://127.0.0.1:2525/danmu?name={name}&epid={episode}",
- "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
- "lives": [
-  {
-   "name": "🍬移动🍬",
-   "type": 0,
-   "url": "./ext/移动",
-   "playerType": 2,
-   "ua": "okhttp/3.15",
-   "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
-  },
-  {
-   "name": "🍬联通🍬",
-   "type": 0,
-   "url": "./ext/联通",
-   "playerType": 2,
-   "ua": "okhttp/3.15",
-   "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
-  },
-  {
-   "name": "🍬电信🍬",
-   "type": 0,
-   "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-   "playerType": 2,
-   "ua": "okhttp/3.15",
-   "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
-  },
-  {
-   "name": "🍬优选🍬",
-   "type": 0,
-   "url": "./ext/live.txt",
-   "playerType": 2,
-   "ua": "okhttp/3.15",
-   "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}"
-  }
- ],
+ "logo": "https://img.freepik.com/free-vector/cute-dolphin-swimming-cartoon-vector-icon-illustration-animal-nature-icon-isolated-flat-vector_138676-12582.jpg?semt=ais_hybrid&w=740&q=80",
+ "wallpaper": "http://tool.teyonds.com/api",
  "parses": [
   {
-   "name": "📦 Json聚合",
-   "type": 3,
-   "url": "Demo"
-  },
-  {
-   "name": "🎬 影视聚合",
-   "type": 3,
-   "url": "影视"
-  },
-  {
-   "name": "🐮 牛牛解析",
-   "type": 1,
-   "url": "",
+   "name": "盘古",
+   "type": 0,
+   "url": "https://www.playm3u8.cn/jiexi.php?url=",
    "ext": {
-    "flag": [
-     "QD4K",
-     "iyf",
-     "duanju",
-     "gzcj",
-     "GTV",
-     "GZYS",
-     "weggz",
-     "Ace"
-    ],
     "header": {
-     "User-Agent": "okhttp/4.9.1"
+     "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
     }
    }
   },
   {
-   "name": "🌃 夜幕解析",
+   "name": "789解析1",
    "type": 0,
-   "url": ""
+   "url": "https://jiexi.789jiexi.icu:4433/?url="
+  },
+  {
+   "name": "789解析2",
+   "type": 0,
+   "url": "https://jiexi.789jiexi.com/?url="
+  },
+  {
+   "name": "虾米解析",
+   "type": 0,
+   "url": "https://jx.xmflv.com/?url="
+  },
+  {
+   "name": "淘片解析",
+   "type": 0,
+   "url": "https://jx.yparse.com/index.php?url="
+  },
+  {
+   "name": "解析1",
+   "type": 0,
+   "url": "https://huayong.net/999/?v="
+  },
+  {
+   "name": "解析2",
+   "type": 0,
+   "url": "https://jx.m3u8.tv/jiexi/?url="
+  },
+  {
+   "name": "解析3",
+   "type": 0,
+   "url": "https://t2.qlplayer.cyou/player/analysis.php?v="
+  },
+  {
+   "name": "解析4",
+   "type": 0,
+   "url": "https://www.ckplayer.vip/jiexi/?url="
+  },
+  {
+   "name": "解析5",
+   "type": 0,
+   "url": "https://nm.xxxc137.top/static/player/artplayer.html?url="
+  },
+  {
+   "name": "解析6",
+   "type": 0,
+   "url": "https://www.yemu.xyz/?url="
+  },
+  {
+   "name": "冰豆",
+   "type": 0,
+   "url": "https://bd.jx.cn/?url="
+  },
+  {
+   "name": "爱酷",
+   "type": 0,
+   "url": "https://jx.zhanlangbu.com/?url="
+  },
+  {
+   "name": "云解析",
+   "type": 0,
+   "url": "https://jx.yparse.com/index.php?url=",
+   "ext": {
+    "header": {
+     "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+    }
+   }
+  },
+  {
+   "name": "777",
+   "type": 0,
+   "url": "https://jx.jsonplayer.com/player/?url=",
+   "ext": {
+    "header": {
+     "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+    }
+   }
+  },
+  {
+   "name": "-剖云-",
+   "type": 0,
+   "url": "https://www.kkvip2022.com/vip/jiexi1/?url=",
+   "ext": {
+    "header": {
+     "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+    }
+   }
+  },
+  {
+   "name": "-全看-",
+   "type": 0,
+   "url": "https://jx.quankan.app/?url=",
+   "ext": {
+    "header": {
+     "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+    }
+   }
   }
  ],
  "doh": [
   {
-   "name": "阿里",
-   "url": "https://dns.alidns.com/dns-query",
+   "name": "Google",
+   "url": "https://dns.google/dns-query",
    "ips": [
-    "223.5.5.5",
-    "223.6.6.6",
-    "2400:3200::1"
-   ]
-  },
-  {
-   "name": "腾讯",
-   "url": "https://doh.pub/dns-query",
-   "ips": [
-    "119.29.29.29",
-    "119.28.28.28",
-    "2402:4e00::"
-   ]
-  },
-  {
-   "name": "360",
-   "url": "https://doh.360.cn/dns-query",
-   "ips": [
-    "101.226.4.6",
-    "218.30.118.6"
+    "8.8.4.4",
+    "8.8.8.8"
    ]
   },
   {
@@ -112,13 +134,199 @@
    ]
   },
   {
-   "name": "Google",
-   "url": "https://dns.google/dns-query",
+   "name": "AdGuard",
+   "url": "https://dns.adguard.com/dns-query",
    "ips": [
-    "8.8.8.8",
-    "8.8.4.4"
+    "94.140.14.140",
+    "94.140.14.141"
+   ]
+  },
+  {
+   "name": "DNSWatch",
+   "url": "https://resolver2.dns.watch/dns-query",
+   "ips": [
+    "84.200.69.80",
+    "84.200.70.40"
+   ]
+  },
+  {
+   "name": "Quad9",
+   "url": "https://dns.quad9.net/dns-quer",
+   "ips": [
+    "9.9.9.9",
+    "149.112.112.112"
    ]
   }
+ ],
+ "ads": [
+  "mozai.4gtv.tv",
+  "static-mozai.4gtv.tv"
+ ],
+ "lives": [],
+ "ijk": [
+  {
+   "group": "软解码",
+   "options": [
+    {
+     "category": 4,
+     "name": "opensles",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "overlay-format",
+     "value": "842225234"
+    },
+    {
+     "category": 4,
+     "name": "framedrop",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "soundtouch",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "start-on-prepared",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "http-detect-range-support",
+     "value": "0"
+    },
+    {
+     "category": 1,
+     "name": "fflags",
+     "value": "fastseek"
+    },
+    {
+     "category": 2,
+     "name": "skip_loop_filter",
+     "value": "48"
+    },
+    {
+     "category": 4,
+     "name": "reconnect",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "enable-accurate-seek",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-auto-rotate",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-handle-resolution-change",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-hevc",
+     "value": "0"
+    },
+    {
+     "category": 1,
+     "name": "dns_cache_timeout",
+     "value": "600000000"
+    }
+   ]
+  },
+  {
+   "group": "硬解码",
+   "options": [
+    {
+     "category": 4,
+     "name": "opensles",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "overlay-format",
+     "value": "842225234"
+    },
+    {
+     "category": 4,
+     "name": "framedrop",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "soundtouch",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "start-on-prepared",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "http-detect-range-support",
+     "value": "0"
+    },
+    {
+     "category": 1,
+     "name": "fflags",
+     "value": "fastseek"
+    },
+    {
+     "category": 2,
+     "name": "skip_loop_filter",
+     "value": "48"
+    },
+    {
+     "category": 4,
+     "name": "reconnect",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "enable-accurate-seek",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-auto-rotate",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-handle-resolution-change",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-hevc",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "dns_cache_timeout",
+     "value": "600000000"
+    }
+   ]
+  }
+ ],
+ "proxy": [
+  "file://TV/proxy.json"
  ],
  "rules": [
   {
@@ -225,203 +433,10 @@
  ],
  "sites": [
   {
-   "key": "豆瓣",
-   "name": "🍬糖果影视🍬",
+   "key": "智能接口",
+   "name": "智能接口",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/zhoujck/config/main/js/豆瓣.js",
-   "searchable": 0,
-   "changeable": 1
-  },
-  {
-   "key": "配置中心",
-   "name": "👨‍🍳‍配置中心",
-   "type": 3,
-   "api": "csp_AAConfigAmns",
-   "searchable": 0,
-   "changeable": 0,
-   "indexs": 0,
-   "style": {
-    "type": "rect",
-    "ratio": 1.43
-   }
-  },
-  {
-   "key": "哔站记录片",
-   "name": "🍬哔站记录片",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/zhoujck/config/main/js/哔哩纪录片.js",
-   "searchable": 1,
-   "ext": ""
-  },
-  {
-   "key": "哔站教育",
-   "name": "🍬哔站教育",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/zhoujck/config/main/js/哔站教育.js",
-   "searchable": 0,
-   "changeable": 0,
-   "ext": "",
-   "style": {
-    "type": "rect",
-    "ratio": 1.43
-   }
-  },
-  {
-   "key": "体育",
-   "name": "🏆瓜子体育",
-   "type": 3,
-   "api": "csp_GuaziLiveAmns",
-   "searchable": 0,
-   "quickSearch": 0,
-   "changeable": 1,
-   "ext": "https://raw.githubusercontent.com/zhoujck/config/main/GuaziLive"
-  },
-  {
-   "name": "🌟┃玩偶┃4 K",
-   "key": "woWogg",
-   "type": 3,
-   "api": "csp_WoggAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://raw.githubusercontent.com/zhoujck/config/main/woWogg"
-  },
-  {
-   "name": "🌟┃木偶┃4 K",
-   "key": "moWobg",
-   "type": 3,
-   "api": "csp_WobgAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://raw.githubusercontent.com/zhoujck/config/main/moWobg"
-  },
-  {
-   "name": "🍿┃橘汁┃4K",
-   "key": "线路11",
-   "type": 3,
-   "api": "csp_AppPtbAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://raw.githubusercontent.com/zhoujck/config/main/Juzhi"
-  },
-  {
-   "name": "🍿┃梦栖┃4K",
-   "key": "线路12",
-   "type": 3,
-   "api": "csp_AppMqAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1
-  },
-  {
-   "name": "🚀瓜子┃秒播",
-   "key": "线路13",
-   "type": 3,
-   "api": "csp_GuaziAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://raw.githubusercontent.com/zhoujck/config/main/Guazi"
-  },
-  {
-   "name": "🚀金牌┃秒播",
-   "key": "线路14",
-   "type": 3,
-   "api": "csp_JinPaiAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1
-  },
-  {
-   "name": "🔆热播┃快速",
-   "key": "线路15",
-   "type": 3,
-   "api": "csp_RbysAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://raw.githubusercontent.com/zhoujck/config/main/Rbys"
-  },
-  {
-   "name": "🔆爱看┃采集",
-   "key": "线路16",
-   "type": 3,
-   "api": "csp_AiBotAmns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1
-  },
-  {
-   "name": "📦师兄┃APP",
-   "key": "线路1",
-   "type": 3,
-   "api": "csp_AppV7Amns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://raw.githubusercontent.com/zhoujck/config/main/AppV7Dsx"
-  },
-  {
-   "name": "📦浮舟┃APP",
-   "key": "线路2",
-   "type": 3,
-   "api": "csp_AppV7Amns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://raw.githubusercontent.com/zhoujck/config/main/AppV7Fz"
-  },
-  {
-   "name": "📦星野┃APP",
-   "key": "线路3",
-   "type": 3,
-   "api": "csp_AppV7Amns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://raw.githubusercontent.com/zhoujck/config/main/AppV7Xy"
-  },
-  {
-   "name": "📦织锦┃APP",
-   "key": "线路4",
-   "type": 3,
-   "api": "csp_AppV7Amns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://raw.githubusercontent.com/zhoujck/config/main/AppV7Zjdr"
-  },
-  {
-   "name": "📦玄珠┃APP",
-   "key": "线路5",
-   "type": 3,
-   "api": "csp_AppV7Amns",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://raw.githubusercontent.com/zhoujck/config/main/AppV7Xyz"
-  },
-  {
-   "name": "呜嗷短剧",
-   "key": "短剧",
-   "type": 3,
-   "api": "csp_HgggAmns",
-   "searchable": 1,
-   "quickSearch": 0,
-   "changeable": 0,
-   "genre": "shortdrama"
-  },
-  {
-   "key": "商店",
-   "name": "🍬应用商店",
-   "type": 3,
-   "api": "csp_Market",
-   "searchable": 0,
-   "changeable": 0,
-   "jar": "./jar/FM.jar",
-   "ext": "https://raw.githubusercontent.com/zhoujck/config/main/ext/market.json"
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/phu889/kjh998/refs/heads/main/智能加载/智能加载v5.1.py"
   }
  ]
 }
