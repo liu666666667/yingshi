@@ -1,129 +1,245 @@
 {
- "spider": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/lh250711.jar;md5;9ab53f593c034c2b80cdc9f4c785a6f3",
- "wallpaper": "./aa.jpg",
- "lives": [
-  {
-   "group": "redirect",
-   "channels": [
-    {
-     "name": "live",
-     "urls": [
-      "proxy://do=live&type=txt&ext="
-     ]
-    }
-   ]
-  }
- ],
+ "wallpaper": "https://xn--ieei-wn6lw489o.v.nxog.top/m/t/",
+ "logo": "../aa.jpg",
+ "spider": "https://raw.liucn.cc/box/fty.jar",
+ "warningText": "【杰歌软件app】提示:\n📢接口软件永远免费 \n📢长期维护切勿贩卖",
  "parses": [
   {
-   "name": "解析聚合",
+   "name": "-聚合-",
    "type": 3,
    "url": "Demo"
   },
   {
-   "name": "Json轮询",
-   "type": 2,
-   "url": "Sequence"
-  },
-  {
-   "name": "巧技",
-   "type": 1,
-   "url": "https://zy.qiaoji8.com/neibu.php?url=",
+   "name": "欧歌解析",
+   "type": "1",
+   "url": "https://欧歌解析.v.nxog.top/m/jx.php?ou=3fd&mz=0&url=",
    "ext": {
-    "flag": [
-     "qq",
-     "腾讯",
-     "qiyi",
-     "爱奇艺",
-     "奇艺",
-     "youku",
-     "优酷",
-     "sohu",
-     "搜狐",
-     "letv",
-     "乐视",
-     "mgtv",
-     "芒果",
-     "tnmb",
-     "seven",
-     "bilibili"
-    ],
     "header": {
-     "User-Agent": "okhttp/4.9.1"
+     "user-agent": "Mozilla/5.0(Linux;Android13;V2049ABuild/TP1A.220624.014;wv)AppleWebKit/537.36(KHTML,likeGecko)Version/4.0Chrome/116.0.0.0MobileSafari/537.36"
     }
    }
   },
   {
-   "name": "巧技二",
+   "name": "-关注-",
    "type": 1,
-   "url": "https://zy.qiaoji8.com/gouzi.php?url=",
+   "url": "https://欧歌解析.v.nxog.top/m/jx.php?ou=3fd&mz=1&url="
+  },
+  {
+   "name": "-装歌API-",
+   "type": 1,
+   "url": "https://欧歌解析.v.nxog.top/m/jx.php?ou=3fd&mz=2&url="
+  },
+  {
+   "name": "-公众号-",
+   "type": 1,
+   "url": "https://欧歌解析.v.nxog.top/m/jx.php?ou=3fd&mz=3&url="
+  },
+  {
+   "name": "装歌APP",
+   "type": 1,
+   "url": "https://mfjx.iwsyy.xyz/?url="
+  },
+  {
+   "name": "线路1",
+   "type": 0,
+   "url": "https://jx.xmflv.com/?url=",
    "ext": {
-    "flag": [
-     "qq",
-     "腾讯",
-     "qiyi",
-     "爱奇艺",
-     "奇艺",
-     "youku",
-     "优酷",
-     "sohu",
-     "搜狐",
-     "letv",
-     "乐视",
-     "mgtv",
-     "芒果",
-     "tnmb",
-     "seven",
-     "bilibili",
-     "1905",
-     "NetFilx"
-    ],
     "header": {
-     "User-Agent": "okhttp/4.9.1"
+     "user-agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/110.0.0.0Safari/537.36Edg/110.0.1587.57"
     }
    }
   },
   {
-   "name": "巧技三",
-   "type": 1,
-   "url": "https://zy.qiaoji8.com/xiafan.php?url=",
+   "name": "线路2",
+   "type": 0,
+   "url": "http://www.ckplayer.vip/jiexi/?url=",
    "ext": {
-    "flag": [
-     "QD4K",
-     "iyf",
-     "duanju",
-     "gzcj",
-     "GTV",
-     "GZYS",
-     "weggz",
-     "Ace"
-    ],
     "header": {
-     "User-Agent": "okhttp/4.9.1"
+     "user-agent": "Mozilla/5.0(Linux;Android13;V2049ABuild/TP1A.220624.014;wv)AppleWebKit/537.36(KHTML,likeGecko)Version/4.0Chrome/116.0.0.0MobileSafari/537.36"
     }
    }
+  },
+  {
+   "name": "线路3",
+   "type": 0,
+   "url": "https://jx.yparse.com/index.php?url=",
+   "ext": {
+    "header": {
+     "user-agent": "Mozilla/5.0(Linux;Android13;V2049ABuild/TP1A.220624.014;wv)AppleWebKit/537.36(KHTML,likeGecko)Version/4.0Chrome/116.0.0.0MobileSafari/537.36"
+    }
+   }
+  },
+  {
+   "name": "线路4",
+   "type": 0,
+   "url": "https://jx.m3u8.tv/jiexi/?url=",
+   "ext": {
+    "header": {
+     "user-agent": "Mozilla/5.0(Linux;Android13;V2049ABuild/TP1A.220624.014;wv)AppleWebKit/537.36(KHTML,likeGecko)Version/4.0Chrome/116.0.0.0MobileSafari/537.36",
+     "referer": "https://jiejie.uk/"
+    }
+   }
+  },
+  {
+   "name": "线路5",
+   "type": 0,
+   "url": "https://cdn.zyc888.top/?url="
+  },
+  {
+   "name": "线路6",
+   "type": 0,
+   "url": "https://bd.jx.cn/?url="
+  },
+  {
+   "name": "线路7",
+   "type": 0,
+   "url": "https://yparse.ik9.cc/index.php?url="
+  }
+ ],
+ "rules": [
+  {
+   "name": "农民",
+   "hosts": [
+    "toutiaovod.com"
+   ],
+   "regex": [
+    "video/tos/cn"
+   ]
+  },
+  {
+   "name": "火山",
+   "hosts": [
+    "huoshan.com"
+   ],
+   "regex": [
+    "item_id="
+   ]
+  },
+  {
+   "name": "抖音",
+   "hosts": [
+    "douyin.com"
+   ],
+   "regex": [
+    "is_play_url="
+   ]
+  },
+  {
+   "name": "饭团点击",
+   "hosts": [
+    "dadagui",
+    "freeok",
+    "dadagui"
+   ],
+   "script": [
+    "document.querySelector(\"#playleftiframe\").contentWindow.document.querySelector(\"#start\").click();"
+   ]
+  },
+  {
+   "name": "毛驴点击",
+   "hosts": [
+    "www.maolvys.com"
+   ],
+   "script": [
+    "document.getElementsByClassName('swal-buttonswal-button--confirm')[0].click()"
+   ]
+  },
+  {
+   "name": "ofiii",
+   "hosts": [
+    "www.ofiii.com"
+   ],
+   "script": [
+    "constplay=document.getElementsByClassName('play_icon')[0],event=newMouseEvent('click',{bubbles:!0,cancelable:!0,view:window,screenX:100,screenY:100,clientX:50,clientY:50,button:0,shiftKey:!1,ctrlKey:!1,altKey:!1,metaKey:!1,modifierState:0});play.dispatchEvent(event);"
+   ]
   }
  ],
  "flags": [
   "youku",
+  "优酷",
+  "优酷",
+  "优酷视频",
   "qq",
-  "QQ",
+  "腾讯",
+  "腾讯",
+  "腾讯视频",
   "iqiyi",
   "qiyi",
-  "letv",
-  "sohu",
-  "pptv",
-  "PPTV",
-  "mgtv",
-  "wasu",
-  "bilibili",
+  "奇艺",
+  "爱奇艺",
+  "爱奇艺",
   "m1905",
-  "seven",
-  "m78",
-  "mtv",
-  "sjs",
-  "dbs",
-  "yds"
+  "xigua",
+  "letv",
+  "leshi",
+  "乐视",
+  "乐视",
+  "sohu",
+  "搜狐",
+  "搜狐",
+  "搜狐视频",
+  "tudou",
+  "pptv",
+  "mgtv",
+  "芒果",
+  "imgo",
+  "芒果TV",
+  "芒果TV",
+  "bilibili",
+  "哔哩",
+  "哔哩哔哩"
+ ],
+ "doh": [
+  {
+   "name": "Google",
+   "url": "https://dns.google/dns-query",
+   "ips": [
+    "8.8.4.4",
+    "8.8.8.8"
+   ]
+  },
+  {
+   "name": "Cloudflare",
+   "url": "https://cloudflare-dns.com/dns-query",
+   "ips": [
+    "1.1.1.1",
+    "1.0.0.1",
+    "2606:4700:4700::1111",
+    "2606:4700:4700::1001"
+   ]
+  },
+  {
+   "name": "AdGuard",
+   "url": "https://dns.adguard.com/dns-query",
+   "ips": [
+    "94.140.14.140",
+    "94.140.14.141"
+   ]
+  },
+  {
+   "name": "DNSWatch",
+   "url": "https://resolver2.dns.watch/dns-query",
+   "ips": [
+    "84.200.69.80",
+    "84.200.70.40"
+   ]
+  },
+  {
+   "name": "Quad9",
+   "url": "https://dns.quad9.net/dns-quer",
+   "ips": [
+    "9.9.9.9",
+    "149.112.112.112"
+   ]
+  }
+ ],
+ "hosts": [
+  "cache.ott.*.itv.cmvideo.cn=base-v4-free-mghy.e.cdn.chinamobile.com",
+  "cache.ott.ystenlive.itv.cmvideo.cn=base-v4-free-mghy.e.cdn.chinamobile.com",
+  "cache.ott.bestlive.itv.cmvideo.cn=base-v4-free-mghy.e.cdn.chinamobile.com",
+  "cache.ott.wasulive.itv.cmvideo.cn=base-v4-free-mghy.e.cdn.chinamobile.com",
+  "cache.ott.fifalive.itv.cmvideo.cn=base-v4-free-mghy.e.cdn.chinamobile.com",
+  "cache.ott.hnbblive.itv.cmvideo.cn=base-v4-free-mghy.e.cdn.chinamobile.com"
  ],
  "ijk": [
   {
@@ -287,331 +403,569 @@
    ]
   }
  ],
+ "ads": [
+  "mimg.0c1q0l.cn",
+  "www.googletagmanager.com",
+  "www.google-analytics.com",
+  "mc.usihnbcq.cn",
+  "mg.g1mm3d.cn",
+  "mscs.svaeuzh.cn",
+  "cnzz.hhttm.top",
+  "tp.vinuxhome.com",
+  "cnzz.mmstat.com",
+  "www.baihuillq.com",
+  "s23.cnzz.com",
+  "z3.cnzz.com",
+  "c.cnzz.com",
+  "stj.v1vo.top",
+  "z12.cnzz.com",
+  "img.mosflower.cn",
+  "tips.gamevvip.com",
+  "ehwe.yhdtns.com",
+  "xdn.cqqc3.com",
+  "www.jixunkyy.cn",
+  "sp.chemacid.cn",
+  "hm.baidu.com",
+  "s9.cnzz.com",
+  "z6.cnzz.com",
+  "um.cavuc.com",
+  "mav.mavuz.com",
+  "wofwk.aoidf3.com",
+  "z5.cnzz.com",
+  "xc.hubeijieshikj.cn",
+  "tj.tianwenhu.com",
+  "xg.gars57.cn",
+  "k.jinxiuzhilv.com",
+  "cdn.bootcss.com",
+  "ppl.xunzhuo123.com",
+  "xomk.jiangjunmh.top",
+  "img.xunzhuo123.com",
+  "z1.cnzz.com",
+  "s13.cnzz.com",
+  "xg.huataisangao.cn",
+  "z7.cnzz.com",
+  "xg.huataisangao.cn",
+  "z2.cnzz.com",
+  "s96.cnzz.com",
+  "q11.cnzz.com",
+  "thy.dacedsfa.cn",
+  "xg.whsbpw.cn",
+  "s19.cnzz.com",
+  "z8.cnzz.com",
+  "s4.cnzz.com",
+  "f5w.as12df.top",
+  "ae01.alicdn.com",
+  "www.92424.cn",
+  "k.wudejia.com",
+  "vivovip.mmszxc.top",
+  "qiu.xixiqiu.com",
+  "cdnjs.hnfenxun.com",
+  "cms.qdwght.com"
+ ],
  "sites": [
   {
-   "key": "热播",
-   "name": "热播┃App",
+   "key": "豆瓣2",
+   "name": "📢【杰歌软件app】",
    "type": 3,
-   "api": "csp_TTian",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg0939791h1l3888jig44gi291li"
+   "api": "csp_Douban",
+   "searchable": 0
   },
   {
-   "key": "追剧",
-   "name": "追剧┃App",
+   "key": "豆瓣1",
+   "name": "📢公告❤更新10.19❤",
    "type": 3,
-   "api": "csp_TTian",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg0939791h1l2681i6g94li291li"
+   "api": "csp_Notice",
+   "searchable": 0,
+   "changeable": 0,
+   "jar": "https://ncstatic-file.clewm.net/rsrc/2025/0916/11/ca89297988221a7e6dd9d8106dc102ab.jpg;md5;ed61f5e30960fa9d7c4ef6cf81a3f01b",
+   "ext": "https://xn--ieei-wn6lw489o.v.nxog.top/m/公告?b=【杰歌软件app】"
   },
   {
-   "key": "csp_xlys",
-   "name": "修罗┃无搜索",
-   "type": 3,
-   "api": "csp_Bdys01",
-   "searchable": 1,
-   "playerType": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i7942476492jlg94li29kk6gi8448ij"
-  },
-  {
-   "key": "剧评",
-   "name": "剧评┃App",
-   "type": 3,
-   "api": "csp_Jpys",
-   "playerType": 1,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i7942463j9j9jh84l8798l8gli652828g332i"
-  },
-  {
-   "key": "巧技二",
-   "name": "巧技┃仅搜索",
+   "key": "搜索",
+   "name": "🐢聚搜｜影视",
    "type": 3,
    "api": "csp_qiao2",
    "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i79425739i7jghj118797l4hj840gi18633331l4708g2h7145403549g44l8ii56i187681hkjj3hhgh1ih3l32j250lk1k786lj20j468hk3hli4l46gig4i3g7g2722328j0136h01i7g5183k22k7gg3i72hk81gl8k9839kl7i0707"
+   "jar": "https://ncstatic.clewm.net/rsrc/2025/0725/20/318ccef14687421637f5aa0ba1021e33.png;md5;939FFBC2941A28CA533F2653FA4B449E",
+   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianluheji/21/7lj763gg402i79425739i7jghj118797l4hj840gi18633331l4708g2h7145403549g44l8ii56i187681hkjj3hhgh1ih3l32j250lk1k786lj20j468hk3hli4l46gig4i3g7g2722328j0136h01i7g5183k22k7gg3i72hk81gl8k9839kl7i0707"
   },
   {
-   "key": "巧技三",
-   "name": "巧技三┃QD4K",
+   "key": "荐片",
+   "name": "💡荐片｜影视",
+   "api": "csp_Jianpian",
    "type": 3,
-   "api": "csp_AppYsV2",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg09397907492i87j2g8128687kgg1ih5hij8772225j4i54l2k91k151k138612h68842ji"
+   "ext": "https://api.ztcgi.com"
   },
   {
-   "key": "yunyun",
-   "name": "云云┃APP",
-   "type": 3,
-   "api": "csp_Qiji",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i79425h2384j4g949j899hll9990i9kjl6l740h1342hjlg1848401g8610h9995i998j351gl38kklkj1hkhll757010k7hji6h377ih37k060g35161jhl3i5h0l2702g7299452l4297k5697g5390lk6935k2i9g48l8j2kh27l1g014k7j9475g8"
-  },
-  {
-   "key": "lanyingys",
-   "name": "橘子4K┃APP",
-   "type": 3,
-   "api": "csp_Qiji",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg0939795i0678i481k40hi2i3ghlg840i9lj166700g1449g3k5244k2017h35698h4739ih31117kigil3k02hl2jk6i5155ih9kkgl311gl37g240g85111ggg2"
-  },
-  {
-   "key": "kafeiys",
-   "name": "狂风┃APP",
-   "type": 3,
-   "api": "csp_Qiji",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i79425k2785j5g552i29kljg4855ki38l3g24570l0lkhkj0h4g191k8449gk8j5h9i942g0gh891k2l104l6k765664gljg7i2l336942gl67jh9405ighg592"
-  },
-  {
-   "key": "huomaoys",
-   "name": "火猫┃App",
-   "type": 3,
-   "api": "csp_Xdai",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i7942523l84j0h849j4jiljggj913il87712l5j530llhh4431503029k48h68l579g873712g887h8ll17kghl302610l0ggjlk00ij31ijg409l666gg9i7l38jji5i0l2183686g74hhj87g4j58k2ig5l08iik581ji9778l038"
-  },
-  {
-   "key": "yizys",
-   "name": "驿站┃App",
-   "type": 3,
-   "api": "csp_Muou",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i7942403h83i2h945858hljhji148i18k2837535112l2qiaojik9075l17028i49g192419i8g3245h3j1l9gi02h6k7732650h3h09jkg759j65hj39l50347k3gj97l4g12l7h6418h6k9j04l26i1glgj3631973hh280lkihjh"
-  },
-  {
-   "key": "主角",
-   "name": "主角┃APP",
-   "type": 3,
-   "api": "csp_Muou",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i794247258k9jh6598585l3g6ij13il8g20g9qiaoji8j9i9k1g3k90h7i507i213k5j602"
-  },
-  {
-   "key": "柚子",
-   "name": "柚子┃App",
-   "type": 3,
-   "api": "csp_Xdai",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg093979590864j880k512jji3g6k69h0496ji693j43161il9gj11020i09i55hhh8h049j8i270ikg84lig81khkl2722758k8g19jl22k996gg23l"
-  },
-  {
-   "key": "永夜",
-   "name": "永夜┃App",
-   "type": 3,
-   "api": "csp_Xdai",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i7942522l99jhh90ljii5g1l09i13i39g2l6i514l56l1li1k5107159113h6945h8g91351kgkijl5l315g8l373614ik8lijlk4329907gg37867541j6k3kjl0k15473488h47206lihgl635k739jkk4175l1kjljh59l2ihj394j43"
-  },
-  {
-   "key": "趣看",
-   "name": "趣看┃App",
-   "type": 3,
-   "api": "csp_Muou",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i7942463j9j9jg1499j87l9g9i413il8gqiaoji20g7g4919j3g019296lk9351hh3k5gg38lj0754il3jg"
-  },
-  {
-   "key": "星河",
-   "name": "星河┃App",
-   "type": 3,
-   "api": "csp_Xdai",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i794247239g9jk10kjl82l3g6845ki2i66j7906194lg6g8460h5k548i51l8805497807509g597kgk419l4l461675gl5g5ikkk329i28lg60h15541k9l3i3h1l266357j8j5625409hl8543522k5"
-  },
-  {
-   "key": "时常",
-   "name": "时常┃APP",
-   "type": 3,
-   "api": "csp_Qiji",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i7942423k8hi1h1498h87k1hi9h0l9ljj69771i4k08k0h4145543139753h0825g9i91751ih18gklk916k4k32k7751k9lj9gh2329j29kl7ih94i52lhk2i5h7k563732gii1669038kk45i6760h0kl6932l5jgljj7j87jl43k03423j31"
-  },
-  {
-   "key": "鲨鱼",
-   "name": "鲨鱼┃APP",
-   "type": 3,
-   "api": "csp_Xdai",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i7942463j9j9jg8558j9jlgh1j913il86313j776l14ljjh3l5k383999648j9064g6h22738938il8jk30k2i6427h67jkhglji910996ig539"
-  },
-  {
-   "key": "优质",
-   "name": "优质┃App",
-   "type": 3,
-   "api": "csp_Xdai",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i7942503g83j2g04i8090khhh8451ik902l6l53510hg9gi410i5607974jhk994283883904gk88l3k549h1g87i754kkjh3jhki2g8724k064g85411gigljkl3g620"
-  },
-  {
-   "key": "客星",
-   "name": "客星┃App",
-   "type": 3,
-   "api": "csp_Xdai",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg0939790i413gi486k509jgi3ggk6j244j6j36j76041707h0lk124l0l0h867j83h576h3j66h4lk89lh5lh1jl3l170647kj09lklji74j56lg673li1h16"
-  },
-  {
-   "key": "蝴蝶",
-   "name": "蝴蝶┃App",
-   "type": 3,
-   "api": "csp_Hudie",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i794255648kj0hj539g9hl7k6jk52ji"
-  },
-  {
-   "key": "柠檬",
-   "name": "柠檬┃App",
-   "type": 3,
-   "api": "csp_Nmvod",
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"
-  },
-  {
-   "key": "AI2",
-   "name": "AI2┃仅搜索",
-   "type": 3,
-   "api": "csp_AI",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg0939795i067li482k704i2igg2k6980j95i631231j400hlgh707531k54864lh88k5h9781740hh287h9k035k8kg697852k5lj9kh276i575jk6kgk444kkkl8j1gggj370h768h473015hll64h265j82hg5667h79k93j4jk16l6215l327l71i922ilh6499j4k9h66297k5gjh4ii39j5107h837lh5104k477449hj1104h1i384l164k779h4595jlkh577l8i6570l23h4hg71hj92243h9076glj4k1k3il2404gl2i4i445ii0ji55578"
-  },
-  {
-   "key": "susou",
-   "name": "速搜┃4K",
-   "type": 3,
-   "api": "csp_AI2",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg0939790i4123i4i0g54l8387hihii54j96jh6k72015j14k3l8045l081i9k52g7994197823i15g18hk2k808hjhl2l754kkjlij8k9358g28hj7hg25j0llkkk8ig8k5782i649k4g2l45i3g51h3227k7gj367kh69llk99g626hh61131l6k2k9069g8l303814k812j733g1kik5lg086591h990jj2725lh73h14i59j104j092h481i3032hg668ki4g907638k7g7jkj2551h71jg24g44952j2hk34k5g6ik13001g29ij71j853gil4j62g75gj9843l357k2i4k04j0k2044000j6il06k964j83i3i10332123j0"
-  },
-  {
-   "key": "AI3",
-   "name": "AI3┃仅搜索",
-   "type": 3,
-   "api": "csp_AI",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg0939795i067li482k704i2igg2k6980j95i631231j5203kgkg585g1k12j84jhl881j8396340hh487l3h30kk8l42l6851klhgjlk836ig69hj36k31i5ikhlki3gjli7k"
-  },
-  {
-   "key": "Dygang",
-   "name": "电影港[边下边播]",
-   "type": 3,
-   "api": "csp_Dygang",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0
-  },
-  {
-   "key": "Lib",
-   "name": "Lib┃直连",
-   "type": 3,
-   "api": "csp_Lib",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i7942463j9j9jhi558k84lhg7845kili62l35535512l0h61j48410h9g5igk9j40908h351hh484h8l60h"
-  },
-  {
-   "key": "NoSearch_csp_DiDuan",
-   "name": "低端┃无搜索",
-   "type": 3,
-   "api": "csp_Ddrk",
-   "searchable": 1,
-   "playerType": 2,
-   "quickSearch": 1,
-   "filterable": 0
-  },
-  {
-   "key": "快看",
-   "name": "快看┃直连",
-   "type": 3,
-   "api": "csp_Kuaikan",
-   "searchable": 1,
-   "playerType": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "360_spider",
-   "name": "360┃解析",
-   "api": "csp_SP360",
-   "type": 3,
-   "filterable": 1,
-   "quickSearch": 1,
-   "searchable": 1,
-   "playerType": 2,
-   "ext": ""
-  },
-  {
-   "key": "ZXZJ",
-   "name": "在线┃直连",
-   "api": "csp_Zxzj",
-   "type": 3,
-   "filterable": 1,
-   "quickSearch": 1,
-   "searchable": 1,
-   "playerType": 2,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i7942463j9j9jgg449698khhh845ki38473"
-  },
-  {
-   "key": "csp_CZSPP",
-   "name": "厂长┃直连",
-   "type": 3,
-   "api": "csp_Czsapp",
-   "searchable": 1,
-   "playerType": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i7942463j9j9jh346968hg5ll845ki38473"
-  },
-  {
-   "key": "csp_sbb",
-   "name": "布布┃直连",
-   "type": 3,
-   "api": "csp_Czsapp",
-   "searchable": 1,
-   "playerType": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i7942463j9j9jg3498k93lhggih54828g332i1j"
-  },
-  {
-   "key": "csp_Auete",
-   "name": "Auete┃无搜索",
-   "type": 3,
-   "api": "csp_Auete",
-   "searchable": 1,
-   "playerType": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "NoSearch_csp_BBB",
-   "name": "哔哩哔哩",
+   "key": "哔️软件",
+   "name": "🅰️软件┃哔哩",
    "type": 3,
    "api": "csp_Bili",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/7lj763gg402i7942463j9j9jg1558j9jl8g19213il86316k465719lik1585907179l13hj8h5j9j"
-  },
-  {
-   "key": "push_agent",
-   "name": "推送",
-   "type": 3,
-   "api": "csp_PushAgent",
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 0,
-   "ext": "https://raw.githubusercontent.com/liu666666667/yingshicang/refs/heads/master/dianying/xianlu4/6666666666666666"
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/软件教程.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "哔哩学堂",
+   "name": "🅰学堂┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/学堂教育.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "哔哩少儿",
+   "name": "🅰少儿┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/少儿合集.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "️小学",
+   "name": "🅰️小学┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/小学课堂.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "️初中",
+   "name": "🅰️初中┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/初中课堂.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "️高中",
+   "name": "🅰️高中┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/高中课堂.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "口才",
+   "name": "🧒口才┃儿童",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/儿童口才.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "拼音",
+   "name": "🧒拼音┃儿童",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/儿童拼音.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "识字",
+   "name": "🧒识字┃儿童",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/儿童识字.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "思维",
+   "name": "🧒思维┃儿童",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/儿童思维.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "英语",
+   "name": "🧒英语┃儿童",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/儿童英语.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "科学",
+   "name": "🧒科学┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/小灯塔科学.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "国学",
+   "name": "🧒国学┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/小灯塔国学.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "地理",
+   "name": "🧒地理┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/小灯塔地理.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "编程",
+   "name": "🧒编程┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/儿童编程.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "武术",
+   "name": "🧒武术┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/儿童武术.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "csp_BBB",
+   "name": "🅱️套餐┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/哔哩套餐1.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "csp_111BB",
+   "name": "🅱️套餐2┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/哔哩套餐2.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "歌曲",
+   "name": "🌈歌曲┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/歌曲MV.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "美食",
+   "name": "🌈美食┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/美食.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "球类",
+   "name": "⚽️球类┃合集",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/球类合集.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "️球星",
+   "name": "⚽️球星┃合集",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/球星合集.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "️演唱",
+   "name": "🅰️演唱┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/演唱会.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "️戏曲",
+   "name": "🅰️戏曲┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/戏曲合集.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "急救教学",
+   "name": "🚑急救｜教学",
+   "type": 3,
+   "api": "csp_FirstAid",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 3.8
+   },
+   "gridview": "0-0-4.1"
+  },
+  {
+   "key": "影视影视",
+   "name": "🅰影视┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": {
+    "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt",
+    "json": "./lib/合集.json"
+   },
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   }
+  },
+  {
+   "key": "push_agent",
+   "name": "📢手机｜推送",
+   "type": 3,
+   "api": "csp_Push",
+   "searchable": 0,
+   "filterable": 0,
+   "changeable": 0
+  },
+  {
+   "key": "应用商店",
+   "name": "🛒本地包更新",
+   "type": 3,
+   "api": "csp_Market",
+   "searchable": 0,
+   "changeable": 0,
+   "ext": "http://123.yy.xn--dkw.xn--6qq986b3xl/zm/sd?b=【杰歌软件app】"
+  },
+  {
+   "key": "免费",
+   "name": "📢接口软件永远免费",
+   "type": 3,
+   "api": "csp_Douban",
+   "jar": "https://ncstatic-file.clewm.net/rsrc/2025/1021/16/3c9119bf60c9e8a6d039ebe4bf73845e.jpg;md5;67a4689f2052b5a92838b9af57f39598"
+  },
+  {
+   "key": "豆瓣4",
+   "name": "📢长期维护切勿贩卖",
+   "type": 3,
+   "api": "csp_Douban",
+   "searchable": 0
   }
  ]
 }
