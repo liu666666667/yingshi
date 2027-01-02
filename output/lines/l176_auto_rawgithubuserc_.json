@@ -1,5 +1,5 @@
 {
- "spider": "https://anime.huime.top/jar/h/4k_anime_fty_merged.4cc2536581f6701394589d32e236540d.jar;md5;4cc2536581f6701394589d32e236540d",
+ "spider": "https://raw.liucn.cc/box/fty.jar",
  "wallpaper": "https://动态壁纸.饭.eu.org/",
  "logo": "https://img.36krcdn.com/hsossms/20261224/v2_610d1f7b3ec74048b552124a8bb41667@000000_img_000",
  "hosts": [
@@ -44,9 +44,6 @@
    "ua": "okHttp/Mod-1.5.0.0"
   }
  ],
- "_说明": "饭太硬官方配置（自动解析） + 4k_anime 线路（插在「我的云盘」之后）",
- "_4k动漫": "目录来自 https://anime.huime.top/anime.json（站点不含解析；data2 为 gh-proxy 备用数据源）；详情/播放经 Init.loader() 转发给 jar 里饭太硬原生的夸克解析（夸克登录见「我的云盘」）。本文件由 src/fetch_fty.py 自动生成。",
- "_generated_at": "2026-12-31 11:42:32 UTC",
  "sites": [
   {
    "key": "点我切源",
@@ -71,21 +68,6 @@
    },
    "ext": {
     "Cloud-drive": "tvfan/Cloud-drive.txt"
-   }
-  },
-  {
-   "key": "4k_anime",
-   "name": "🎬4K动漫A┃夸克解析",
-   "type": 3,
-   "api": "csp_Anime4KGuard",
-   "timeout": 30,
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "ext": {
-    "Cloud-drive": "tvfan/Cloud-drive.txt",
-    "data": "https://anime.huime.top/anime.json",
-    "data2": "https://gh-proxy.com/https://raw.githubusercontent.com/huime180/4k_anime/main/public/anime.json"
    }
   },
   {
@@ -115,7 +97,7 @@
    "searchable": 0,
    "quickSearch": 0,
    "changeable": 0,
-   "ext": "https://raw.githubusercontent.com/huime180/4k_anime/main/config/uqGL1fpJNAUN8ORQgIPD+b6l+CzC2t8="
+   "ext": "https://raw.githubusercontent.com/qist/tvbox/master/uqGL1fpJNAUN8ORQgIPD+b6l+CzC2t8="
   },
   {
    "key": "MTV1",
@@ -159,7 +141,7 @@
    "name": "💡聚剧┃四盘",
    "type": 3,
    "api": "csp_SeedhubGuard",
-   "ext": "https://raw.githubusercontent.com/huime180/4k_anime/main/config/5++kwLhNYm9UrO9wh7Dl7eKamTee4s/5",
+   "ext": "https://raw.githubusercontent.com/qist/tvbox/master/5++kwLhNYm9UrO9wh7Dl7eKamTee4s/5",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
@@ -193,7 +175,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "ext": "https://raw.githubusercontent.com/huime180/4k_anime/main/config/rfOIzPkSUkANv6AT2prC8aD6+WjK3tPozSUvL572CklJZV9L6ysy+LVxZfJR1dM5o3ePLoIPjnos/W4yTqlgUtqU/aeuWHa5fKzelf2sVzGilRkvdFcCpBwt4dB24J1GEdZi4DsMHkz6Ge+zjX/4lHrfVcSOjIFNIHP1TGLmwiCpZd34DfAtn2npr5u6BiYW36CCIID+khfgtA1QQQjazWJBV3hjZT57WbmPs4WoqoDf3MGfd+4AaVzVjPnSLAOD2edXSp3gLgdURjXO5rPlrsRhysXbhlAyQA15/MbFhVwQeGBiKp/Om1PLYiw01LYiplgqx1mxcnCu3SSrfadD2cKgPdJhQi6Ns55eNIeZoiEWrnfgxcAnnhd5nWDZ67WBbRK1YBs1pV05B3ICXao4njVgOB+AbpZJjzs+4PgYLocnQhq0w5RxRFDq1REMpMgSdgE8wYzUtzPO0HcKhCUb01/DQiU9Iy/kZor8+cABH603aMYHOqNXQFJ4R4LFZ8IbYaWLmqhvUm8iQV0ZLHj4NqF+uQnjy89nsQQT2q8FzQG9bod3dmQXCuRaHYCS9ghnVTWCd8TE2CIhY02jyXbE3APr+YN9l/ey1FgdYR7G4c9ZlkHOpEtorwSksB/tkX1+AA=="
+   "ext": "https://raw.githubusercontent.com/qist/tvbox/master/rfOIzPkSUkANv6AT2prC8aD6+WjK3tPozSUvL572CklJZV9L6ysy+LVxZfJR1dM5o3ePLoIPjnos/W4yTqlgUtqU/aeuWHa5fKzelf2sVzGilRkvdFcCpBwt4dB24J1GEdZi4DsMHkz6Ge+zjX/4lHrfVcSOjIFNIHP1TGLmwiCpZd34DfAtn2npr5u6BiYW36CCIID+khfgtA1QQQjazWJBV3hjZT57WbmPs4WoqoDf3MGfd+4AaVzVjPnSLAOD2edXSp3gLgdURjXO5rPlrsRhysXbhlAyQA15/MbFhVwQeGBiKp/Om1PLYiw01LYiplgqx1mxcnCu3SSrfadD2cKgPdJhQi6Ns55eNIeZoiEWrnfgxcAnnhd5nWDZ67WBbRK1YBs1pV05B3ICXao4njVgOB+AbpZJjzs+4PgYLocnQhq0w5RxRFDq1REMpMgSdgE8wYzUtzPO0HcKhCUb01/DQiU9Iy/kZor8+cABH603aMYHOqNXQFJ4R4LFZ8IbYaWLmqhvUm8iQV0ZLHj4NqF+uQnjy89nsQQT2q8FzQG9bod3dmQXCuRaHYCS9ghnVTWCd8TE2CIhY02jyXbE3APr+YN9l/ey1FgdYR7G4c9ZlkHOpEtorwSksB/tkX1+AA=="
   },
   {
    "key": "厂长",
@@ -282,7 +264,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "ext": "https://raw.githubusercontent.com/huime180/4k_anime/main/config/rfOIzPkSUkANv6AT2prC8en3+Trbx4jq3i8iepe3AAlFJlcJ8nEyo7U0Zv5Ly99uvDeRbsAQwngm4DhwCew4GZ2NpO2FWja5GbiLw/2+VyOxmwVkfRMWv4r7F0yFFcgHZdBu8XhZS17qCOz4hFXmThTNJJ6r6izqIDiy35MRVt1r5SFVFYMtnUTQrp+ZBiYW36CCI5fykR7RtA1QQQjazGJoVUFvZT57WbmPsbmEq4PL3sG/d+4AaXHujcfaLgOj2edXRYrRLyZgRDXu5rPlrch5yOPchlAyQA15/MbFhVwQeGBiKp/Ol0PSYQ0L1LYiplgqx0aqcFWB3SSrfadD1ta+PdJhQi6Ns55eNKyCrQIerEX3CWe/XK76nWvQ56ODrocvbicwZNeFBEManAuunz1sNQ2DrzHETbmz4uIhIKURTSi2DzPpheVx1xMUpM0KdwYvDStMdYpN338GiDAa0ljQjoKl4a1pZL7G+94WHpgTaMYHOYBZQWdjR4LFZ8IbYaWLmbViXGQ0Q1467upx9DPMuiXhyvxJcKCd25sXD7kQb7RxdFMuy0DUzXHYRuD9"
+   "ext": "https://raw.githubusercontent.com/qist/tvbox/master/rfOIzPkSUkANv6AT2prC8en3+Trbx4jq3i8iepe3AAlFJlcJ8nEyo7U0Zv5Ly99uvDeRbsAQwngm4DhwCew4GZ2NpO2FWja5GbiLw/2+VyOxmwVkfRMWv4r7F0yFFcgHZdBu8XhZS17qCOz4hFXmThTNJJ6r6izqIDiy35MRVt1r5SFVFYMtnUTQrp+ZBiYW36CCI5fykR7RtA1QQQjazGJoVUFvZT57WbmPsbmEq4PL3sG/d+4AaXHujcfaLgOj2edXRYrRLyZgRDXu5rPlrch5yOPchlAyQA15/MbFhVwQeGBiKp/Ol0PSYQ0L1LYiplgqx0aqcFWB3SSrfadD1ta+PdJhQi6Ns55eNKyCrQIerEX3CWe/XK76nWvQ56ODrocvbicwZNeFBEManAuunz1sNQ2DrzHETbmz4uIhIKURTSi2DzPpheVx1xMUpM0KdwYvDStMdYpN338GiDAa0ljQjoKl4a1pZL7G+94WHpgTaMYHOYBZQWdjR4LFZ8IbYaWLmbViXGQ0Q1467upx9DPMuiXhyvxJcKCd25sXD7kQb7RxdFMuy0DUzXHYRuD9"
   },
   {
    "key": "剧迷",
@@ -303,7 +285,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
-   "ext": "https://raw.githubusercontent.com/huime180/4k_anime/main/config/uqGL1bNENExT7/hGxpSE5qU="
+   "ext": "https://raw.githubusercontent.com/qist/tvbox/master/uqGL1bNENExT7/hGxpSE5qU="
   },
   {
    "key": "风云",
@@ -441,8 +423,8 @@
    "key": "虎牙js",
    "name": "🐯虎牙┃直播",
    "type": 3,
-   "api": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-   "ext": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/虎牙.js",
+   "api": "https://raw.githubusercontent.com/qist/tvbox/master/FTY/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/qist/tvbox/master/FTY/虎牙.js",
    "style": {
     "type": "rect",
     "ratio": 1.755
@@ -457,8 +439,8 @@
    "key": "斗鱼js",
    "name": "🐟斗鱼┃直播",
    "type": 3,
-   "api": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-   "ext": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/斗鱼直播.js",
+   "api": "https://raw.githubusercontent.com/qist/tvbox/master/FTY/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/qist/tvbox/master/FTY/斗鱼直播.js",
    "style": {
     "type": "rect",
     "ratio": 1.755
@@ -585,8 +567,8 @@
    "key": "dr_兔小贝",
    "name": "📚儿童┃启蒙",
    "type": 3,
-   "api": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-   "ext": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
+   "api": "https://raw.githubusercontent.com/qist/tvbox/master/FTY/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/qist/tvbox/master/FTY/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
    "style": {
     "type": "rect",
     "ratio": 1.597
